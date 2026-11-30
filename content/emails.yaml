@@ -359,7 +359,7 @@ tracks:
           body: |
             {{ greeting }}
 
-            {{ company or "Your team" }}'s last order with us was {{ last_order_date }}{% if po_number %} on PO {{ po_number }}{% endif %}. In case stock is getting low, here is what was on it:
+            {{ company or "Your team" }}'s last order with us was {{ last_order_date }}{% if po_number %} on PO {{ po_number }}{% endif %}. Do you need to restock? Here is what was on that order:
 
             {% for c in consumables %}
             - {{ c.qty | int }} x {{ c.display }} ({{ c.sku }})
